@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,600,700&f[]=satoshi@400,500,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="scrollbar.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Satoshi', 'ui-sans-serif', 'system-ui'],
+                        display: ['Clash Display', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="font-sans text-gray-800">
+
+    <header class="bg-white shadow-sm fixed top-0 left-0 w-full z-20">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <h1 class="text-2xl font-display font-bold text-indigo-600">Pet&Style</h1>
+
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="#home" class="hover:text-indigo-600">Início</a>
+                <a href="#produtos" class="hover:text-indigo-600">Produtos</a>
+                <a href="#depoimentos" class="hover:text-indigo-600">Depoimentos</a>
+                <a href="#contato" class="hover:text-indigo-600">Contato</a>
+            </nav>
+
+            <button id="menu-btn" aria-expanded="false" aria-controls="mobile-menu"
+                class="md:hidden focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon icon-tabler icons-tabler-outline icon-tabler-menu-2">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path d="M4 6l16 0" />
+                    <path d="M4 12l16 0" />
+                    <path d="M4 18l16 0" />
+                </svg>
+            </button>
+        </div>
+
+        <nav id="mobile-menu"
+            class="md:hidden overflow-hidden max-h-[0px] opacity-0 transition-[max-height,opacity] duration-300 bg-white shadow-md">
+            <div class="flex flex-col px-4 py-2 space-y-2">
+                <a href="#home" class="py-2">Início</a>
+                <a href="#produtos" class="py-2">Produtos</a>
+                <a href="#depoimentos" class="py-2">Depoimentos</a>
+                <a href="#contato" class="py-2">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="relative bg-indigo-50 pt-16">
+        <div class="grid md:grid-cols-2 min-h-[calc(100vh-4rem)]">
+
+            <div class="flex flex-col justify-center px-8 md:px-16 py-12 space-y-6 z-10 relative">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-gray-900">
+                    Estilo e conforto para o seu pet!
+                </h2>
+                <p class="text-base sm:text-lg text-gray-600">
+                    Na Pet&Style você encontra acessórios, caminhas e brinquedos que unem beleza e qualidade.
+                </p>
+                <a href="#produtos"
+                    class="inline-block bg-indigo-600 text-white px-8 py-3 rounded-lg font-medium hover:bg-indigo-700 transition w-max">
+                    Ver Produtos
+                </a>
+            </div>
+
+            <div class="w-full h-full relative">
+                <div
+                    class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1530281700549-e82e7bf110d6')] bg-cover bg-center">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="produtos" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-display font-bold text-center text-gray-900 mb-12">Nossos Produtos</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1581888227599-779811939961?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Caminha" class="rounded-md mb-4 w-full h-auto aspect-[3/4] object-cover">
+                    <h4 class="font-display font-semibold text-lg">Caminha Deluxe</h4>
+                    <p class="text-sm text-gray-600">Conforto e estilo para o descanso do seu pet.</p>
+                    <p class="font-semibold text-indigo-600 mt-2">R$ 89,90</p>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1669891286005-8e32cc879a3f?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Brinquedo" class="rounded-md mb-4">
+                    <h4 class="font-display font-semibold text-lg">Varinha de pena para gato</h4>
+                    <p class="text-sm text-gray-600">Entreterimento perfeito para qualquer gato.</p>
+                    <p class="font-semibold text-indigo-600 mt-2">R$ 29,90</p>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1661222440173-7c69627be903?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Coleira" class="rounded-md mb-4">
+                    <h4 class="font-display font-semibold text-lg">Coleira Fashion</h4>
+                    <p class="text-sm text-gray-600">Estilo e segurança nos passeios.</p>
+                    <p class="font-semibold text-indigo-600 mt-2">R$ 67,90</p>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-lg shadow hover:shadow-md transition">
+                    <img src="https://images.unsplash.com/photo-1578561187811-e22f09c78757?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Roupinha" class="rounded-md mb-4 w-full h-auto aspect-[3/4] object-cover">
+                    <h4 class="font-display font-semibold text-lg">Roupinha Charmosa</h4>
+                    <p class="text-sm text-gray-600">Deixe seu pet estiloso em qualquer ocasião.</p>
+                    <p class="font-semibold text-indigo-600 mt-2">R$ 99,90</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="py-16 bg-indigo-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-3xl font-display font-bold text-center text-gray-900 mb-12">O que dizem nossos clientes</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="relative bg-white p-6 rounded-lg shadow hover:shadow-md transition">
+                    <p class="italic text-gray-700">“Meu cachorro amou a caminha nova, super confortável e linda!”</p>
+                    <span class="block mt-4 font-semibold text-gray-900">— Juliana M.</span>
+                    <span class="absolute bottom-4 right-4 text-indigo-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M10 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                            <path
+                                d="M19 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                        </svg>
+                    </span>
+                </div>
+
+                <div class="relative bg-white p-6 rounded-lg shadow hover:shadow-md transition">
+                    <p class="italic text-gray-700">“Produtos de ótima qualidade e design incrível, recomendo!”</p>
+                    <span class="block mt-4 font-semibold text-gray-900">— Carlos A.</span>
+                    <span class="absolute bottom-4 right-4 text-indigo-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M10 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                            <path
+                                d="M19 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                        </svg>
+                    </span>
+                </div>
+
+                <div class="relative bg-white p-6 rounded-lg shadow hover:shadow-md transition">
+                    <p class="italic text-gray-700">“Adorei a roupinha, meu gatinho ficou ainda mais fofo!”</p>
+                    <span class="block mt-4 font-semibold text-gray-900">— Fernanda R.</span>
+                    <span class="absolute bottom-4 right-4 text-indigo-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M10 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                            <path
+                                d="M19 11h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v6c0 2.667 -1.333 4.333 -4 5" />
+                        </svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h3 class="text-3xl font-display font-bold text-center text-gray-900 mb-12">Entre em Contato</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <p class="flex items-center text-gray-700 space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z" />
+                            <path d="M3 7l9 6l9 -6" />
+                        </svg>
+                        <strong>E-mail:</strong>
+                        <a href="mailto:contato@petstyle.com"
+                            class="text-gray-700 hover:text-indigo-600">contato@petstyle.com</a>
+                    </p>
+
+                    <p class="flex items-center text-gray-700 space-x-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                        </svg>
+                        <strong>Telefone:</strong>
+                        <a href="tel:+5511999999999" class="text-gray-700 hover:text-indigo-600">(11) 99999-9999</a>
+                    </p>
+                </div>
+
+                <form class="bg-gray-50 p-6 rounded-lg shadow space-y-4">
+                    <input type="text" placeholder="Seu nome"
+                        class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <input type="email" placeholder="Seu e-mail"
+                        class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <textarea placeholder="Sua mensagem" rows="4"
+                        class="w-full p-3 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                    <button type="submit"
+                        class="w-full bg-indigo-600 text-white py-3 rounded-md font-medium hover:bg-indigo-700 transition">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-indigo-600 text-white text-center py-4">
+        <p>&copy; 2025 Pet&Style - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>
